@@ -14,8 +14,8 @@ http://example.com/categories/index.html
 http://example.com/pages/c4dtoa/index.html
 http://example.com/gallery/index.html
 http://example.com/link/index.html
-http://example.com/gallery/albums/index.html
 http://example.com/instruction/index.html
+http://example.com/gallery/albums/index.html
 http://example.com/message/index.html
 http://example.com/music/index.html
 http://example.com/2020/03/20/%E6%96%B0%E5%9F%9F%E5%90%8D%E5%85%AC%E5%91%8A/
