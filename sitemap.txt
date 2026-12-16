@@ -13,8 +13,8 @@ http://example.com/2024/04/12/240412photo/
 http://example.com/categories/index.html
 http://example.com/pages/c4dtoa/index.html
 http://example.com/gallery/index.html
-http://example.com/link/index.html
 http://example.com/instruction/index.html
+http://example.com/link/index.html
 http://example.com/gallery/albums/index.html
 http://example.com/message/index.html
 http://example.com/music/index.html
